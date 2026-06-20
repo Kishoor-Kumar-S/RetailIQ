@@ -1,0 +1,29 @@
+project:
+  name: RetailIQ
+  version: "1.0.0"
+  description: End-to-end retail analytics data pipeline
+
+spark:
+  app_name: RetailIQ
+  master: local[*]
+  delta_extensions: true
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  delta_base: data/processed
+
+database:
+  host: localhost
+  port: 5432
+  name: retailiq
+  user: airflow
+
+airflow:
+  dag_id: retail_etl_dag
+  schedule: "@daily"
+  retries: 2
+
+dashboard:
+  port: 8501
+  refresh_interval_seconds: 300
