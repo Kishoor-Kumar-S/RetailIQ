@@ -1,16 +1,16 @@
-# 🛒 RetailIQ — End-to-End Retail Analytics Data Pipeline
+#  RetailIQ — End-to-End Retail Analytics Data Pipeline
 
 > A production-style ETL pipeline built with PySpark, Apache Airflow, Delta Lake, and Streamlit for real-time retail business intelligence.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 RetailIQ is a scalable **data engineering project** that simulates a real-world retail analytics platform. It ingests raw customer, product, and sales data, transforms it through a star schema model, stores it reliably using Delta Lake, and exposes insights via an interactive Streamlit dashboard.
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Raw Data (CSV/JSON)
@@ -33,7 +33,7 @@ Raw Data (CSV/JSON)
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 RetailIQ/
@@ -70,7 +70,7 @@ RetailIQ/
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -83,7 +83,7 @@ RetailIQ/
 
 ---
 
-## 📊 Data Model — Star Schema
+##  Data Model — Star Schema
 
 ```
                   ┌─────────────────┐
@@ -110,7 +110,7 @@ RetailIQ/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -163,7 +163,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 📈 Dashboard Features
+##  Dashboard Features
 
 - **Revenue Trends** — Monthly and quarterly revenue visualization
 - **Top-Selling Products** — Bar charts with category breakdown
@@ -173,7 +173,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 pytest tests/ -v
@@ -181,7 +181,7 @@ pytest tests/ -v
 
 ---
 
-## 🔑 Key Highlights
+##  Key Highlights
 
 - ✅ End-to-end ETL orchestrated with **Apache Airflow** DAGs
 - ✅ **Star schema** optimized for multi-dimensional OLAP queries
@@ -191,7 +191,7 @@ pytest tests/ -v
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
 
